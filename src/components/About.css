@@ -1,0 +1,1011 @@
+.about-page {
+  padding-top: 0; /* No padding since frames will be full height */
+}
+
+/* Frame Structure */
+.frame {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--white);
+}
+
+.frame-content {
+  max-width: 1400px;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Frame 1 - Main About Section */
+.frame-1 {
+  background: var(--white);
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.frame-1 .frame-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Centered Quote */
+.centered-quote {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  position: relative;
+}
+
+.centered-quote::before {
+  content: '"';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem;
+  color: rgba(139, 0, 0, 0.15);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.centered-quote::after {
+  content: '"';
+  position: absolute;
+  bottom: -20px;
+  right: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem;
+  color: rgba(139, 0, 0, 0.15);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.centered-quote .main-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 500;
+  color: var(--deep-red);
+  line-height: 1.5;
+  margin: 0;
+  letter-spacing: 0.01em;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 2px 4px rgba(139, 0, 0, 0.1);
+}
+
+/* 6 Services Boxes Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 2rem;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* 1 column */
+    grid-template-rows: none;   /* Let rows auto-adjust */
+  }
+}
+
+/* 📱 Portrait iPad: 3 columns layout */
+@media (min-width: 601px) and (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    grid-template-rows: repeat(2, auto);   /* 2 rows */
+  }
+}
+
+.service-box {
+  background: linear-gradient(135deg, var(--deep-red) 0%, var(--maroon) 100%);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 30px rgba(139, 0, 0, 0.2);
+  cursor: pointer;
+  padding: 2rem 1.5rem;
+  height: 200px;
+  width: 100%;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+}
+
+.service-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="50" cy="10" r="0.5" fill="rgba(255,255,255,0.05)"/><circle cx="10" cy="60" r="0.5" fill="rgba(255,255,255,0.05)"/><circle cx="90" cy="40" r="0.5" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.3;
+  border-radius: 15px;
+  transition: opacity 0.3s ease;
+}
+
+.service-box:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 25px 60px rgba(139, 0, 0, 0.4);
+}
+
+.service-box:hover::before {
+  opacity: 0.5;
+}
+
+/* Additional hover effects */
+.service-box::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.6s ease;
+}
+
+.service-box:hover::after {
+  left: 100%;
+}
+
+.service-box .service-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--white);
+  position: relative;
+  z-index: 2;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.service-box .service-title {
+  font-family: 'Optima', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--white);
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  line-height: 1.4;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+}
+
+.service-box:hover .service-number {
+  transform: scale(1.1);
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.service-box:hover .service-title {
+  transform: scale(1.05);
+  opacity: 1;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Staggered Animation for Boxes */
+.service-box:nth-child(1) { animation-delay: 0.1s; }
+.service-box:nth-child(2) { animation-delay: 0.2s; }
+.service-box:nth-child(3) { animation-delay: 0.3s; }
+.service-box:nth-child(4) { animation-delay: 0.4s; }
+.service-box:nth-child(5) { animation-delay: 0.5s; }
+.service-box:nth-child(6) { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.service-box {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+/* Row 1 - Quote Section (Larger) */
+.quote-section {
+  position: relative;
+  height: 50vh;
+  margin-bottom: 2rem;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+  background-color: var(--light-grey);
+  min-height: 400px;
+}
+
+.quote-background {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: var(--light-grey);
+}
+
+.quote-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.quote-background:hover img {
+  transform: scale(1.05);
+}
+
+.quote-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.quote-text {
+  text-align: center;
+  max-width: 800px;
+}
+
+.main-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.3;
+  margin: 0;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+  letter-spacing: -0.01em;
+  position: relative;
+  z-index: 3;
+  text-align: center;
+}
+
+/* Row 2 - Belief Section */
+.belief-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  padding: 2rem 0;
+  flex-shrink: 0;
+}
+
+.belief-content {
+  text-align: center;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.belief-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: var(--black);
+  line-height: 1.5;
+  margin: 0;
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+
+/* Row 3 - Services Section */
+.services-section {
+  padding: 2rem 0;
+  flex-shrink: 0;
+}
+
+
+
+/* Frame 2 - My Story Section */
+.frame-2 {
+  background: linear-gradient(135deg, var(--light-grey) 0%, #e8e8e8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.frame-2 .frame-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  align-items: stretch;
+  min-height: auto;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.story-image {
+  height: auto;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.story-image:hover img {
+  opacity: 0.8;
+  transform: scale(1.02);
+}
+
+.story-content {
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 4rem 3rem;
+  position: relative;
+}
+
+.story-content::before {
+  content: '';
+  position: absolute;
+  left: -2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 60%;
+  background: linear-gradient(180deg, var(--gold) 0%, var(--light-gold) 100%);
+  border-radius: 2px;
+}
+
+.story-text {
+  max-width: 600px;
+  text-align: left;
+}
+
+.story-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--dark-brown) 0%, var(--maroon) 50%, var(--deep-red) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.story-heading::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--light-gold) 100%);
+  border-radius: 2px;
+}
+
+.story-paragraph {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.2rem;
+  color: var(--dark-grey);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  text-align: left;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.story-paragraph:first-of-type {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--black);
+  margin-bottom: 2.5rem;
+}
+
+.story-paragraph:last-child {
+  margin-bottom: 0;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--black);
+}
+
+/* Frame 3 - What Sets Me Apart Section */
+.frame-3 {
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.frame-3 .frame-content {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+  height: 100vh;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 3rem;
+}
+
+.rotated-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.vertical-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  transform: rotate(-90deg);
+  text-orientation: mixed;
+  white-space: nowrap;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(139, 0, 0, 0.2);
+}
+
+.apart-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  height: 100%;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.apart-image {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  height: 400px;
+}
+
+.left-image {
+  height: 300px;
+}
+
+.right-image {
+  height: 400px;
+}
+
+.apart-image:hover {
+  transform: translateY(-3px);
+}
+
+.apart-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.apart-points {
+  height: 100%;
+  background: var(--white);
+  border: 2px solid var(--deep-red);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 15px 40px rgba(139, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.apart-points::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(139, 0, 0, 0.02) 0%, rgba(91, 2, 2, 0.02) 100%);
+  border-radius: 18px;
+}
+
+.points-header {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--deep-red);
+  margin-bottom: 2rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.points-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.point-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(139, 0, 0, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+.point-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.point-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  min-width: 60px;
+  text-align: center;
+}
+
+.point-content {
+  flex: 1;
+}
+
+.point-title {
+  font-family: 'Optima', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--deep-red);
+  margin-bottom: 0.8rem;
+  line-height: 1.3;
+  position: relative;
+  z-index: 2;
+}
+
+.point-description {
+  font-family: 'Optima', sans-serif;
+  font-size: 1rem;
+  color: var(--maroon);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .centered-quote .main-quote {
+    font-size: 2.2rem;
+  }
+  
+  .centered-quote::before {
+    font-size: 6rem;
+    top: -10px;
+    left: 10px;
+  }
+  
+  .centered-quote::after {
+    font-size: 6rem;
+    bottom: -10px;
+    right: 10px;
+  }
+  
+  .belief-text {
+    font-size: 1.6rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, auto);
+    gap: 1.5rem;
+    max-width: 400px;
+  }
+  
+  .service-box {
+    height: 150px;
+    padding: 1.5rem 1rem;
+    aspect-ratio: 1;
+  }
+  
+  .service-box .service-title {
+    font-size: 0.9rem;
+  }
+  
+  .service-item {
+    flex: none;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .frame-2 .frame-content {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  
+  .story-image {
+    height: 50vh;
+  }
+  
+  .story-content {
+    height: auto;
+    padding: 3rem 2rem;
+  }
+  
+  .story-heading {
+    font-size: 3.2rem;
+  }
+  
+  .story-paragraph {
+    font-size: 1.1rem;
+  }
+  
+  .story-paragraph:first-of-type {
+    font-size: 1.2rem;
+  }
+  
+  .frame-3 .frame-content {
+    grid-template-columns: 100px 1fr 1fr;
+    gap: 1.5rem;
+    padding: 3rem 2rem;
+  }
+  
+  .vertical-text {
+    font-size: 2rem;
+  }
+  
+  .left-image {
+    height: 250px;
+  }
+  
+  .right-image {
+    height: 350px;
+  }
+  
+  .apart-points {
+    padding: 2rem;
+  }
+  
+  .points-header {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .frame-content {
+    padding: 1rem;
+    padding-top: 4rem;
+  }
+  
+  .quote-section {
+    height: 40vh;
+    margin-bottom: 1.5rem;
+  }
+  
+  .quote-overlay {
+    padding: 2rem;
+  }
+  
+  .centered-quote .main-quote {
+    font-size: 1.8rem;
+  }
+  
+  .centered-quote::before {
+    font-size: 5rem;
+    top: -5px;
+    left: 5px;
+  }
+  
+  .centered-quote::after {
+    font-size: 5rem;
+    bottom: -5px;
+    right: 5px;
+  }
+  
+  .centered-quote {
+    padding: 2rem 1.5rem;
+  }
+  
+  .belief-content {
+    padding: 2rem 1.5rem;
+  }
+  
+  .belief-text {
+    font-size: 1.4rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, auto);
+    gap: 1rem;
+    max-width: 350px;
+  }
+  
+  .service-box {
+    height: 120px;
+    padding: 1rem 0.8rem;
+    aspect-ratio: 1;
+  }
+  
+  .service-box .service-number {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .service-box .service-title {
+    font-size: 0.8rem;
+  }
+  
+  .service-item {
+    flex: none;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .frame-2 .frame-content {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  
+  .story-image {
+    height: 40vh;
+  }
+  
+  .story-content {
+    height: auto;
+    padding: 2rem 1.5rem;
+  }
+  
+  .story-heading {
+    font-size: 2.8rem;
+  }
+  
+  .story-paragraph {
+    font-size: 1rem;
+  }
+  
+  .story-paragraph:first-of-type {
+    font-size: 1.1rem;
+  }
+  
+  .frame-3 .frame-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem 1rem;
+    min-height: auto;
+    height: auto;
+  }
+  
+  .frame-3 {
+    min-height: auto;
+    height: auto;
+    padding-bottom: 3rem;
+  }
+  
+  .rotated-heading {
+    height: auto;
+    order: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0;
+    margin: 1rem 0;
+  }
+  
+  .vertical-text {
+    writing-mode: horizontal-tb;
+    text-orientation: initial;
+    font-size: 2.2rem;
+    text-align: center;
+    transform: none;
+    white-space: normal;
+    margin: 0;
+  }
+  
+  .apart-images {
+    order: 2;
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+  }
+  
+  .left-image {
+    height: 200px;
+  }
+  
+  .right-image {
+    height: 300px;
+  }
+  
+  .apart-points {
+    order: 3;
+    height: auto;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .points-header {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .point-item {
+    flex-direction: column;
+    gap: 1rem;
+    padding-bottom: 2.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.2);
+  }
+  
+  .point-item:last-child {
+    padding-bottom: 2rem;
+    margin-bottom: 0;
+    border-bottom: none;
+  }
+  
+  .point-number {
+    min-width: auto;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .quote-section {
+    height: 35vh;
+  }
+  
+  .quote-overlay {
+    padding: 1.5rem;
+  }
+  
+  .centered-quote .main-quote {
+    font-size: 1.5rem;
+  }
+  
+  .centered-quote::before {
+    font-size: 4rem;
+    top: 0;
+    left: 0;
+  }
+  
+  .centered-quote::after {
+    font-size: 4rem;
+    bottom: 0;
+    right: 0;
+  }
+  
+  .centered-quote {
+    padding: 1.5rem 1rem;
+  }
+  
+  .belief-content {
+    padding: 1.5rem 1rem;
+  }
+  
+  .belief-text {
+    font-size: 1.2rem;
+  }
+  
+  .service-item {
+    padding: 1.2rem 0.8rem;
+  }
+  
+  .service-title {
+    font-size: 0.9rem;
+  }
+  
+  .frame-2 .frame-content {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  
+  .story-image {
+    height: 35vh;
+  }
+  
+  .story-content {
+    height: auto;
+    padding: 1.5rem 1rem;
+  }
+  
+  .story-heading {
+    font-size: 2.2rem;
+  }
+  
+  .story-paragraph {
+    font-size: 0.95rem;
+  }
+  
+  .story-paragraph:first-of-type {
+    font-size: 1rem;
+  }
+  
+  .frame-3 .frame-content {
+    padding: 1.5rem 1rem;
+  }
+  
+  .vertical-text {
+    font-size: 1.8rem;
+    writing-mode: horizontal-tb;
+    text-orientation: initial;
+    transform: none;
+    white-space: normal;
+    text-align: center;
+  }
+  
+  .left-image {
+    height: 150px;
+  }
+  
+  .right-image {
+    height: 250px;
+  }
+  
+  .apart-points {
+    padding: 1rem;
+  }
+  
+  .points-header {
+    font-size: 1.4rem;
+  }
+  
+  .point-title {
+    font-size: 1.1rem;
+  }
+  
+  .point-description {
+    font-size: 0.9rem;
+  }
+}

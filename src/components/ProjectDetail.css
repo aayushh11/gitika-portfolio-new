@@ -1,0 +1,487 @@
+.project-detail {
+  padding-top: 100px;
+  min-height: 100vh;
+  background-color: var(--white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Back Navigation */
+.back-navigation {
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  font-family: 'Optima', sans-serif;
+  font-size: 1rem;
+  color: var(--deep-red);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.back-link:hover {
+  color: var(--maroon);
+  transform: translateX(-5px);
+}
+
+/* Project Header */
+.project-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.project-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  line-height: 1.2;
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+}
+
+/* Project Meta Section */
+.project-meta-section {
+  margin: 3rem 0;
+  padding: 0;
+}
+
+.project-meta {
+  background: var(--white);
+  border-radius: 15px;
+  padding: 2.5rem;
+  margin: 0 auto 3rem auto;
+  max-width: 900px;
+  position: relative;
+}
+
+.project-meta::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--deep-red), var(--maroon));
+  border-radius: 15px 0 0 15px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.meta-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.meta-label {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--deep-red);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+/* Removed underline from meta labels */
+
+.meta-value {
+  font-family: 'Optima', sans-serif;
+  font-size: 1.1rem;
+  color: var(--dark-grey);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Project Media */
+.project-media {
+  margin-bottom: 3rem;
+}
+
+/* Project Content */
+.project-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Content sections now use .project-meta class for consistency */
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--deep-red);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+/* Removed underline from section titles */
+
+.section-text {
+  font-family: 'Optima', sans-serif;
+  font-size: 1.1rem;
+  color: var(--dark-grey);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Approach List */
+.approach-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.approach-item {
+  font-family: 'Optima', sans-serif;
+  font-size: 1.1rem;
+  color: var(--dark-grey);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  padding-left: 2.5rem;
+  position: relative;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.approach-item::before {
+  content: '●';
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  color: var(--deep-red);
+  font-weight: bold;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.approach-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Reflection Quote */
+.reflection-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--deep-red);
+  line-height: 1.6;
+  margin: 0;
+  position: relative;
+  text-align: center;
+}
+
+.reflection-quote::before {
+  content: '"';
+  font-size: 4rem;
+  color: var(--deep-red);
+  position: absolute;
+  left: -20px;
+  top: -20px;
+  font-family: 'Playfair Display', serif;
+  opacity: 0.3;
+}
+
+.reflection-quote::after {
+  content: '"';
+  font-size: 4rem;
+  color: var(--deep-red);
+  position: absolute;
+  right: -20px;
+  bottom: -40px;
+  font-family: 'Playfair Display', serif;
+  opacity: 0.3;
+}
+
+/* Call to Action */
+.project-cta {
+  text-align: center;
+  margin: 4rem 0;
+  padding: 3rem 0;
+  border-top: 2px solid rgba(139, 0, 0, 0.1);
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.pitch-deck-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  background: linear-gradient(135deg, var(--deep-red) 0%, var(--maroon) 100%);
+  color: var(--white);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 50px;
+  box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.pitch-deck-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.pitch-deck-btn:hover::before {
+  left: 100%;
+}
+
+.pitch-deck-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(139, 0, 0, 0.4);
+  background: linear-gradient(135deg, var(--maroon) 0%, var(--dark-brown) 100%);
+}
+
+/* Secondary Button Variant */
+.pitch-deck-btn.secondary {
+  background: transparent;
+  color: var(--deep-red);
+  border: 2px solid var(--deep-red);
+}
+
+.pitch-deck-btn.secondary:hover {
+  background: var(--deep-red);
+  color: var(--white);
+  border-color: var(--deep-red);
+}
+
+/* Tertiary Button Variant */
+.pitch-deck-btn.tertiary {
+  background: transparent;
+  color: var(--maroon);
+  border: 2px solid var(--maroon);
+}
+
+.pitch-deck-btn.tertiary:hover {
+  background: var(--maroon);
+  color: var(--white);
+  border-color: var(--maroon);
+}
+
+/* Protected Button Variant */
+.pitch-deck-btn.protected {
+  background: linear-gradient(135deg, #6B7280 0%, #4B5563 100%);
+  color: var(--white);
+  border: 2px solid #6B7280;
+}
+
+.pitch-deck-btn.protected:hover {
+  background: linear-gradient(135deg, #4B5563 0%, #374151 100%);
+  border-color: #4B5563;
+  color: var(--white);
+}
+
+/* Disclaimer Section */
+.disclaimer-section {
+  border: 2px solid #F59E0B;
+  background: rgba(251, 191, 36, 0.05);
+}
+
+.disclaimer-section::before {
+  background: linear-gradient(to bottom, #F59E0B, #D97706);
+}
+
+.disclaimer-content {
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.2);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.disclaimer-text {
+  font-family: 'Optima', sans-serif;
+  font-size: 1rem;
+  color: #92400E;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Project Not Found */
+.project-not-found {
+  padding-top: 100px;
+  min-height: 100vh;
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.project-not-found h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--deep-red);
+  margin-bottom: 1rem;
+}
+
+.project-not-found p {
+  font-family: 'Optima', sans-serif;
+  font-size: 1.2rem;
+  color: var(--dark-grey);
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(135deg, var(--deep-red) 0%, var(--maroon) 100%);
+  color: var(--white);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(139, 0, 0, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .project-title {
+    font-size: 2.2rem;
+  }
+  
+  .meta-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .project-meta {
+    padding: 2rem;
+  }
+  
+  .meta-label {
+    font-size: 1.8rem;
+  }
+  
+  /* All sections now use .project-meta class */
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .section-text {
+    font-size: 1rem;
+  }
+  
+  .approach-item {
+    font-size: 1rem;
+    padding-left: 2rem;
+  }
+  
+  .reflection-quote {
+    font-size: 1.1rem;
+  }
+  
+  .reflection-quote::before,
+  .reflection-quote::after {
+    font-size: 3rem;
+  }
+  
+  .reflection-quote::before {
+    left: -15px;
+    top: -15px;
+  }
+  
+  .reflection-quote::after {
+    right: -15px;
+    bottom: -30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-detail {
+    padding-top: 80px;
+  }
+  
+  .project-title {
+    font-size: 1.8rem;
+  }
+  
+  .project-meta {
+    padding: 1.5rem;
+  }
+  
+  /* All sections now use .project-meta class */
+  
+  .meta-label {
+    font-size: 1.5rem;
+  }
+  
+  /* Removed underline from meta labels */
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .pitch-deck-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+  
+  .cta-buttons {
+    gap: 1rem;
+  }
+  
+  .approach-item {
+    padding-left: 1.8rem;
+  }
+  
+  .reflection-quote::before,
+  .reflection-quote::after {
+    font-size: 2.5rem;
+  }
+  
+  .reflection-quote::before {
+    left: -10px;
+    top: -10px;
+  }
+  
+  .reflection-quote::after {
+    right: -10px;
+    bottom: -25px;
+  }
+}

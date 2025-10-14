@@ -1,0 +1,2939 @@
+{
+  "timestamp": "2025-09-20T10:41:14.826Z",
+  "filesProcessed": 61,
+  "imagesGenerated": 366,
+  "originalTotalSize": 670666290,
+  "optimizedTotalSize": 16809601,
+  "spaceSaved": 653856689,
+  "compressionRatio": 97.49359685276563,
+  "results": [
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 84144,
+      "outputSize": 4070,
+      "compressionRatio": "95.2",
+      "path": "public\\optimized\\images\\webp\\35_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 84144,
+      "outputSize": 8415,
+      "compressionRatio": "90.0",
+      "path": "public\\optimized\\images\\jpg\\35_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 84144,
+      "outputSize": 15956,
+      "compressionRatio": "81.0",
+      "path": "public\\optimized\\images\\webp\\35_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 84144,
+      "outputSize": 34198,
+      "compressionRatio": "59.4",
+      "path": "public\\optimized\\images\\jpg\\35_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 84144,
+      "outputSize": 24008,
+      "compressionRatio": "71.5",
+      "path": "public\\optimized\\images\\webp\\35_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 84144,
+      "outputSize": 55888,
+      "compressionRatio": "33.6",
+      "path": "public\\optimized\\images\\jpg\\35_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 559348,
+      "outputSize": 4368,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\webp\\about me 1_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 559348,
+      "outputSize": 9256,
+      "compressionRatio": "98.3",
+      "path": "public\\optimized\\images\\jpg\\about me 1_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 559348,
+      "outputSize": 22852,
+      "compressionRatio": "95.9",
+      "path": "public\\optimized\\images\\webp\\about me 1_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 559348,
+      "outputSize": 50167,
+      "compressionRatio": "91.0",
+      "path": "public\\optimized\\images\\jpg\\about me 1_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 559348,
+      "outputSize": 59224,
+      "compressionRatio": "89.4",
+      "path": "public\\optimized\\images\\webp\\about me 1_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 559348,
+      "outputSize": 120455,
+      "compressionRatio": "78.5",
+      "path": "public\\optimized\\images\\jpg\\about me 1_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 4023061,
+      "outputSize": 3540,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\about me 3.1_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 4023061,
+      "outputSize": 5934,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\about me 3.1_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 4023061,
+      "outputSize": 20868,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\about me 3.1_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 4023061,
+      "outputSize": 39009,
+      "compressionRatio": "99.0",
+      "path": "public\\optimized\\images\\jpg\\about me 3.1_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 4023061,
+      "outputSize": 35782,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\about me 3.1_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 4023061,
+      "outputSize": 68495,
+      "compressionRatio": "98.3",
+      "path": "public\\optimized\\images\\jpg\\about me 3.1_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 171265,
+      "outputSize": 3286,
+      "compressionRatio": "98.1",
+      "path": "public\\optimized\\images\\webp\\about me 3_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 171265,
+      "outputSize": 5983,
+      "compressionRatio": "96.5",
+      "path": "public\\optimized\\images\\jpg\\about me 3_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 171265,
+      "outputSize": 19538,
+      "compressionRatio": "88.6",
+      "path": "public\\optimized\\images\\webp\\about me 3_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 171265,
+      "outputSize": 40751,
+      "compressionRatio": "76.2",
+      "path": "public\\optimized\\images\\jpg\\about me 3_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 171265,
+      "outputSize": 32452,
+      "compressionRatio": "81.1",
+      "path": "public\\optimized\\images\\webp\\about me 3_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 171265,
+      "outputSize": 68803,
+      "compressionRatio": "59.8",
+      "path": "public\\optimized\\images\\jpg\\about me 3_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3345189,
+      "outputSize": 7356,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\about me 4.2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3345189,
+      "outputSize": 10135,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\about me 4.2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3345189,
+      "outputSize": 43190,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\about me 4.2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3345189,
+      "outputSize": 66771,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\jpg\\about me 4.2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3345189,
+      "outputSize": 70590,
+      "compressionRatio": "97.9",
+      "path": "public\\optimized\\images\\webp\\about me 4.2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3345189,
+      "outputSize": 112210,
+      "compressionRatio": "96.6",
+      "path": "public\\optimized\\images\\jpg\\about me 4.2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 297747,
+      "outputSize": 7440,
+      "compressionRatio": "97.5",
+      "path": "public\\optimized\\images\\webp\\about me 4_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 297747,
+      "outputSize": 10065,
+      "compressionRatio": "96.6",
+      "path": "public\\optimized\\images\\jpg\\about me 4_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 297747,
+      "outputSize": 47726,
+      "compressionRatio": "84.0",
+      "path": "public\\optimized\\images\\webp\\about me 4_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 297747,
+      "outputSize": 72033,
+      "compressionRatio": "75.8",
+      "path": "public\\optimized\\images\\jpg\\about me 4_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 297747,
+      "outputSize": 76168,
+      "compressionRatio": "74.4",
+      "path": "public\\optimized\\images\\webp\\about me 4_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 297747,
+      "outputSize": 120362,
+      "compressionRatio": "59.6",
+      "path": "public\\optimized\\images\\jpg\\about me 4_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 890597,
+      "outputSize": 1916,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 890597,
+      "outputSize": 3642,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 890597,
+      "outputSize": 11290,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 890597,
+      "outputSize": 22711,
+      "compressionRatio": "97.4",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 890597,
+      "outputSize": 17904,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 890597,
+      "outputSize": 37227,
+      "compressionRatio": "95.8",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (1)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 369704,
+      "outputSize": 2700,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 369704,
+      "outputSize": 5553,
+      "compressionRatio": "98.5",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 369704,
+      "outputSize": 11740,
+      "compressionRatio": "96.8",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 369704,
+      "outputSize": 28017,
+      "compressionRatio": "92.4",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 369704,
+      "outputSize": 17474,
+      "compressionRatio": "95.3",
+      "path": "public\\optimized\\images\\webp\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 369704,
+      "outputSize": 41014,
+      "compressionRatio": "88.9",
+      "path": "public\\optimized\\images\\jpg\\Gitika  Rohra_Process Book_LXMT Candidacy review (2)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 886933,
+      "outputSize": 6684,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\webp\\Dad Mode 3 Dad's-Reminders-2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 886933,
+      "outputSize": 11364,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\Dad Mode 3 Dad's-Reminders-2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 886933,
+      "outputSize": 25252,
+      "compressionRatio": "97.2",
+      "path": "public\\optimized\\images\\webp\\Dad Mode 3 Dad's-Reminders-2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 886933,
+      "outputSize": 49998,
+      "compressionRatio": "94.4",
+      "path": "public\\optimized\\images\\jpg\\Dad Mode 3 Dad's-Reminders-2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 886933,
+      "outputSize": 41348,
+      "compressionRatio": "95.3",
+      "path": "public\\optimized\\images\\webp\\Dad Mode 3 Dad's-Reminders-2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 886933,
+      "outputSize": 89263,
+      "compressionRatio": "89.9",
+      "path": "public\\optimized\\images\\jpg\\Dad Mode 3 Dad's-Reminders-2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 7797548,
+      "outputSize": 12188,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\Face Swap Filter_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 7797548,
+      "outputSize": 14741,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\Face Swap Filter_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 7797548,
+      "outputSize": 47254,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\Face Swap Filter_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 7797548,
+      "outputSize": 70746,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\jpg\\Face Swap Filter_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 7797548,
+      "outputSize": 83650,
+      "compressionRatio": "98.9",
+      "path": "public\\optimized\\images\\webp\\Face Swap Filter_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 7797548,
+      "outputSize": 135182,
+      "compressionRatio": "98.3",
+      "path": "public\\optimized\\images\\jpg\\Face Swap Filter_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 14058,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\OOH 1 Burrito_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 18997,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\OOH 1 Burrito_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 97496,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\OOH 1 Burrito_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 129741,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\OOH 1 Burrito_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 227920,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\OOH 1 Burrito_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 296002,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\OOH 1 Burrito_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 4388124,
+      "outputSize": 5066,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\Portfolio_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 4388124,
+      "outputSize": 9528,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\Portfolio_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 4388124,
+      "outputSize": 22510,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\Portfolio_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 4388124,
+      "outputSize": 44880,
+      "compressionRatio": "99.0",
+      "path": "public\\optimized\\images\\jpg\\Portfolio_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 4388124,
+      "outputSize": 40248,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\Portfolio_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 4388124,
+      "outputSize": 79784,
+      "compressionRatio": "98.2",
+      "path": "public\\optimized\\images\\jpg\\Portfolio_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 9343006,
+      "outputSize": 13176,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\17_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 9343006,
+      "outputSize": 18380,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\17_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 9343006,
+      "outputSize": 60546,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\17_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 9343006,
+      "outputSize": 93561,
+      "compressionRatio": "99.0",
+      "path": "public\\optimized\\images\\jpg\\17_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 9343006,
+      "outputSize": 118024,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\17_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 9343006,
+      "outputSize": 185758,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\jpg\\17_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3498757,
+      "outputSize": 3804,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\20_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3498757,
+      "outputSize": 7714,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\20_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3498757,
+      "outputSize": 18144,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\20_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3498757,
+      "outputSize": 43279,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\jpg\\20_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3498757,
+      "outputSize": 37068,
+      "compressionRatio": "98.9",
+      "path": "public\\optimized\\images\\webp\\20_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3498757,
+      "outputSize": 92601,
+      "compressionRatio": "97.4",
+      "path": "public\\optimized\\images\\jpg\\20_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 5830,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\22_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 9338,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\22_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 28856,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\22_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 52420,
+      "compressionRatio": "98.6",
+      "path": "public\\optimized\\images\\jpg\\22_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 48808,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\22_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 99834,
+      "compressionRatio": "97.4",
+      "path": "public\\optimized\\images\\jpg\\22_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 4133686,
+      "outputSize": 7638,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\29_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 4133686,
+      "outputSize": 11362,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\29_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 4133686,
+      "outputSize": 28642,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\29_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 4133686,
+      "outputSize": 52733,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\29_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 4133686,
+      "outputSize": 46656,
+      "compressionRatio": "98.9",
+      "path": "public\\optimized\\images\\webp\\29_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 4133686,
+      "outputSize": 96971,
+      "compressionRatio": "97.7",
+      "path": "public\\optimized\\images\\jpg\\29_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3103787,
+      "outputSize": 4006,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\35_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3103787,
+      "outputSize": 7714,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\35_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3103787,
+      "outputSize": 15158,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\35_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3103787,
+      "outputSize": 38256,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\jpg\\35_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3103787,
+      "outputSize": 25566,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\webp\\35_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3103787,
+      "outputSize": 74915,
+      "compressionRatio": "97.6",
+      "path": "public\\optimized\\images\\jpg\\35_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 143930,
+      "outputSize": 4960,
+      "compressionRatio": "96.6",
+      "path": "public\\optimized\\images\\webp\\aditya_birla_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 143930,
+      "outputSize": 8263,
+      "compressionRatio": "94.3",
+      "path": "public\\optimized\\images\\jpg\\aditya_birla_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 143930,
+      "outputSize": 18944,
+      "compressionRatio": "86.8",
+      "path": "public\\optimized\\images\\webp\\aditya_birla_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 143930,
+      "outputSize": 36419,
+      "compressionRatio": "74.7",
+      "path": "public\\optimized\\images\\jpg\\aditya_birla_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 143930,
+      "outputSize": 32778,
+      "compressionRatio": "77.2",
+      "path": "public\\optimized\\images\\webp\\aditya_birla_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 143930,
+      "outputSize": 66383,
+      "compressionRatio": "53.9",
+      "path": "public\\optimized\\images\\jpg\\aditya_birla_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 14058,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\alexa_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 18997,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\alexa_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 97496,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\alexa_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 129741,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\alexa_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 45454881,
+      "outputSize": 227920,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\alexa_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 45454881,
+      "outputSize": 296002,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\alexa_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 5830,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\bloni_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 9338,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\bloni_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 28856,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\bloni_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 52420,
+      "compressionRatio": "98.6",
+      "path": "public\\optimized\\images\\jpg\\bloni_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3881730,
+      "outputSize": 48808,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\bloni_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3881730,
+      "outputSize": 99834,
+      "compressionRatio": "97.4",
+      "path": "public\\optimized\\images\\jpg\\bloni_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 118545,
+      "outputSize": 2158,
+      "compressionRatio": "98.2",
+      "path": "public\\optimized\\images\\webp\\jade_blue_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 118545,
+      "outputSize": 4193,
+      "compressionRatio": "96.5",
+      "path": "public\\optimized\\images\\jpg\\jade_blue_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 118545,
+      "outputSize": 7790,
+      "compressionRatio": "93.4",
+      "path": "public\\optimized\\images\\webp\\jade_blue_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 118545,
+      "outputSize": 15936,
+      "compressionRatio": "86.6",
+      "path": "public\\optimized\\images\\jpg\\jade_blue_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 118545,
+      "outputSize": 12500,
+      "compressionRatio": "89.5",
+      "path": "public\\optimized\\images\\webp\\jade_blue_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 118545,
+      "outputSize": 27156,
+      "compressionRatio": "77.1",
+      "path": "public\\optimized\\images\\jpg\\jade_blue_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 6996,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\marine_serre_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 10508,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\marine_serre_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 36228,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\marine_serre_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 53842,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\marine_serre_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 76086,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\webp\\marine_serre_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 114570,
+      "compressionRatio": "98.2",
+      "path": "public\\optimized\\images\\jpg\\marine_serre_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 353238,
+      "outputSize": 5934,
+      "compressionRatio": "98.3",
+      "path": "public\\optimized\\images\\webp\\miu_miu_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 353238,
+      "outputSize": 10478,
+      "compressionRatio": "97.0",
+      "path": "public\\optimized\\images\\jpg\\miu_miu_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 353238,
+      "outputSize": 24188,
+      "compressionRatio": "93.2",
+      "path": "public\\optimized\\images\\webp\\miu_miu_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 353238,
+      "outputSize": 52701,
+      "compressionRatio": "85.1",
+      "path": "public\\optimized\\images\\jpg\\miu_miu_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 353238,
+      "outputSize": 69114,
+      "compressionRatio": "80.4",
+      "path": "public\\optimized\\images\\webp\\miu_miu_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 353238,
+      "outputSize": 127196,
+      "compressionRatio": "64.0",
+      "path": "public\\optimized\\images\\jpg\\miu_miu_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 221840,
+      "outputSize": 8270,
+      "compressionRatio": "96.3",
+      "path": "public\\optimized\\images\\webp\\murakami_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 221840,
+      "outputSize": 12288,
+      "compressionRatio": "94.5",
+      "path": "public\\optimized\\images\\jpg\\murakami_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 221840,
+      "outputSize": 36156,
+      "compressionRatio": "83.7",
+      "path": "public\\optimized\\images\\webp\\murakami_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 221840,
+      "outputSize": 60392,
+      "compressionRatio": "72.8",
+      "path": "public\\optimized\\images\\jpg\\murakami_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 221840,
+      "outputSize": 59178,
+      "compressionRatio": "73.3",
+      "path": "public\\optimized\\images\\webp\\murakami_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 221840,
+      "outputSize": 109202,
+      "compressionRatio": "50.8",
+      "path": "public\\optimized\\images\\jpg\\murakami_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 387198,
+      "outputSize": 8536,
+      "compressionRatio": "97.8",
+      "path": "public\\optimized\\images\\webp\\ralph_lauren_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 387198,
+      "outputSize": 14891,
+      "compressionRatio": "96.2",
+      "path": "public\\optimized\\images\\jpg\\ralph_lauren_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 387198,
+      "outputSize": 46174,
+      "compressionRatio": "88.1",
+      "path": "public\\optimized\\images\\webp\\ralph_lauren_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 387198,
+      "outputSize": 82473,
+      "compressionRatio": "78.7",
+      "path": "public\\optimized\\images\\jpg\\ralph_lauren_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 387198,
+      "outputSize": 91978,
+      "compressionRatio": "76.2",
+      "path": "public\\optimized\\images\\webp\\ralph_lauren_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 387198,
+      "outputSize": 169293,
+      "compressionRatio": "56.3",
+      "path": "public\\optimized\\images\\jpg\\ralph_lauren_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 383057,
+      "outputSize": 10938,
+      "compressionRatio": "97.1",
+      "path": "public\\optimized\\images\\webp\\scad_pro_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 383057,
+      "outputSize": 14641,
+      "compressionRatio": "96.2",
+      "path": "public\\optimized\\images\\jpg\\scad_pro_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 383057,
+      "outputSize": 62942,
+      "compressionRatio": "83.6",
+      "path": "public\\optimized\\images\\webp\\scad_pro_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 383057,
+      "outputSize": 94325,
+      "compressionRatio": "75.4",
+      "path": "public\\optimized\\images\\jpg\\scad_pro_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 383057,
+      "outputSize": 114486,
+      "compressionRatio": "70.1",
+      "path": "public\\optimized\\images\\webp\\scad_pro_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 383057,
+      "outputSize": 182427,
+      "compressionRatio": "52.4",
+      "path": "public\\optimized\\images\\jpg\\scad_pro_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 172991,
+      "outputSize": 6556,
+      "compressionRatio": "96.2",
+      "path": "public\\optimized\\images\\webp\\yamamoto_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 172991,
+      "outputSize": 10084,
+      "compressionRatio": "94.2",
+      "path": "public\\optimized\\images\\jpg\\yamamoto_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 172991,
+      "outputSize": 26108,
+      "compressionRatio": "84.9",
+      "path": "public\\optimized\\images\\webp\\yamamoto_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 172991,
+      "outputSize": 48421,
+      "compressionRatio": "72.0",
+      "path": "public\\optimized\\images\\jpg\\yamamoto_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 172991,
+      "outputSize": 43038,
+      "compressionRatio": "75.1",
+      "path": "public\\optimized\\images\\webp\\yamamoto_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 172991,
+      "outputSize": 86594,
+      "compressionRatio": "49.9",
+      "path": "public\\optimized\\images\\jpg\\yamamoto_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 113811,
+      "outputSize": 3996,
+      "compressionRatio": "96.5",
+      "path": "public\\optimized\\images\\webp\\home 4_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 113811,
+      "outputSize": 6631,
+      "compressionRatio": "94.2",
+      "path": "public\\optimized\\images\\jpg\\home 4_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 113811,
+      "outputSize": 18160,
+      "compressionRatio": "84.0",
+      "path": "public\\optimized\\images\\webp\\home 4_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 113811,
+      "outputSize": 37324,
+      "compressionRatio": "67.2",
+      "path": "public\\optimized\\images\\jpg\\home 4_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 113811,
+      "outputSize": 29432,
+      "compressionRatio": "74.1",
+      "path": "public\\optimized\\images\\webp\\home 4_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 113811,
+      "outputSize": 63920,
+      "compressionRatio": "43.8",
+      "path": "public\\optimized\\images\\jpg\\home 4_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 3175178,
+      "outputSize": 2892,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\Home page 2.1_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 3175178,
+      "outputSize": 5176,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.1_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 3175178,
+      "outputSize": 13488,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\Home page 2.1_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 3175178,
+      "outputSize": 27678,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.1_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 3175178,
+      "outputSize": 22258,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\Home page 2.1_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 3175178,
+      "outputSize": 46665,
+      "compressionRatio": "98.5",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.1_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 53925,
+      "outputSize": 1630,
+      "compressionRatio": "97.0",
+      "path": "public\\optimized\\images\\webp\\home page 2.2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 53925,
+      "outputSize": 3391,
+      "compressionRatio": "93.7",
+      "path": "public\\optimized\\images\\jpg\\home page 2.2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 53925,
+      "outputSize": 7322,
+      "compressionRatio": "86.4",
+      "path": "public\\optimized\\images\\webp\\home page 2.2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 53925,
+      "outputSize": 19215,
+      "compressionRatio": "64.4",
+      "path": "public\\optimized\\images\\jpg\\home page 2.2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 53925,
+      "outputSize": 10484,
+      "compressionRatio": "80.6",
+      "path": "public\\optimized\\images\\webp\\home page 2.2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 53925,
+      "outputSize": 29682,
+      "compressionRatio": "45.0",
+      "path": "public\\optimized\\images\\jpg\\home page 2.2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 900465,
+      "outputSize": 3242,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\Home page 2.3_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 900465,
+      "outputSize": 5426,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.3_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 900465,
+      "outputSize": 14322,
+      "compressionRatio": "98.4",
+      "path": "public\\optimized\\images\\webp\\Home page 2.3_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 900465,
+      "outputSize": 29214,
+      "compressionRatio": "96.8",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.3_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 900465,
+      "outputSize": 21058,
+      "compressionRatio": "97.7",
+      "path": "public\\optimized\\images\\webp\\Home page 2.3_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 900465,
+      "outputSize": 45029,
+      "compressionRatio": "95.0",
+      "path": "public\\optimized\\images\\jpg\\Home page 2.3_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 652620,
+      "outputSize": 3206,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\home page 3_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 652620,
+      "outputSize": 5484,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\home page 3_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 652620,
+      "outputSize": 18262,
+      "compressionRatio": "97.2",
+      "path": "public\\optimized\\images\\webp\\home page 3_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 652620,
+      "outputSize": 33165,
+      "compressionRatio": "94.9",
+      "path": "public\\optimized\\images\\jpg\\home page 3_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 652620,
+      "outputSize": 27486,
+      "compressionRatio": "95.8",
+      "path": "public\\optimized\\images\\webp\\home page 3_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 652620,
+      "outputSize": 54022,
+      "compressionRatio": "91.7",
+      "path": "public\\optimized\\images\\jpg\\home page 3_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 6996,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\Marine Serre Image  _thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 10508,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\Marine Serre Image  _thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 36228,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\Marine Serre Image  _medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 53842,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\Marine Serre Image  _medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 6428512,
+      "outputSize": 76086,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\webp\\Marine Serre Image  _large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 6428512,
+      "outputSize": 114570,
+      "compressionRatio": "98.2",
+      "path": "public\\optimized\\images\\jpg\\Marine Serre Image  _large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 365712,
+      "outputSize": 5876,
+      "compressionRatio": "98.4",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (1)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 365712,
+      "outputSize": 9838,
+      "compressionRatio": "97.3",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (1)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 365712,
+      "outputSize": 25260,
+      "compressionRatio": "93.1",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (1)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 365712,
+      "outputSize": 43601,
+      "compressionRatio": "88.1",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (1)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 365712,
+      "outputSize": 41966,
+      "compressionRatio": "88.5",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (1)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 365712,
+      "outputSize": 76445,
+      "compressionRatio": "79.1",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (1)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 2287332,
+      "outputSize": 10926,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (2)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 2287332,
+      "outputSize": 18488,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (2)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 2287332,
+      "outputSize": 46196,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (2)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 2287332,
+      "outputSize": 89706,
+      "compressionRatio": "96.1",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (2)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 2287332,
+      "outputSize": 82496,
+      "compressionRatio": "96.4",
+      "path": "public\\optimized\\images\\webp\\MARINE SERRE swimwear supply chain (2)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 2287332,
+      "outputSize": 162282,
+      "compressionRatio": "92.9",
+      "path": "public\\optimized\\images\\jpg\\MARINE SERRE swimwear supply chain (2)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 52450152,
+      "outputSize": 15800,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\editorial _thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 52450152,
+      "outputSize": 20542,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\editorial _thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 52450152,
+      "outputSize": 80334,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\editorial _medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 52450152,
+      "outputSize": 114899,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\editorial _medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 52450152,
+      "outputSize": 145402,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\webp\\editorial _large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 52450152,
+      "outputSize": 223293,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\jpg\\editorial _large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 61066963,
+      "outputSize": 12728,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\group re_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 61066963,
+      "outputSize": 17556,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\group re_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 61066963,
+      "outputSize": 65992,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\group re_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 61066963,
+      "outputSize": 96230,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\group re_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 61066963,
+      "outputSize": 133406,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\group re_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 61066963,
+      "outputSize": 196499,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\group re_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 4092,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\kabir2 (1)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 7263,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\kabir2 (1)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 23236,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\kabir2 (1)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 42987,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\kabir2 (1)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 44192,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\kabir2 (1)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 87016,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\kabir2 (1)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 4092,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\kabir2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 7263,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\kabir2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 23236,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\kabir2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 42987,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\kabir2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 64524906,
+      "outputSize": 44192,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\kabir2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 64524906,
+      "outputSize": 87016,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\kabir2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 50466413,
+      "outputSize": 7100,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\perri 1_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 50466413,
+      "outputSize": 12681,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\perri 1_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 50466413,
+      "outputSize": 25258,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\perri 1_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 50466413,
+      "outputSize": 55233,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\perri 1_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 50466413,
+      "outputSize": 43066,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\perri 1_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 50466413,
+      "outputSize": 100620,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\perri 1_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 46621781,
+      "outputSize": 11146,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\tennis_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 46621781,
+      "outputSize": 16318,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\tennis_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 46621781,
+      "outputSize": 46386,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\tennis_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 46621781,
+      "outputSize": 78388,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\tennis_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 46621781,
+      "outputSize": 81606,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\tennis_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 46621781,
+      "outputSize": 147164,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\tennis_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 40329610,
+      "outputSize": 10074,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\will 2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 40329610,
+      "outputSize": 13675,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\will 2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 40329610,
+      "outputSize": 52436,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\will 2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 40329610,
+      "outputSize": 83714,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\will 2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 40329610,
+      "outputSize": 78712,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\will 2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 40329610,
+      "outputSize": 131526,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\will 2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 10875899,
+      "outputSize": 10400,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (1)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 10875899,
+      "outputSize": 15902,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (1)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 10875899,
+      "outputSize": 43196,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (1)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 10875899,
+      "outputSize": 74920,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (1)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 10875899,
+      "outputSize": 75372,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (1)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 10875899,
+      "outputSize": 138264,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (1)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 14228816,
+      "outputSize": 13554,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (2)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 14228816,
+      "outputSize": 17605,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (2)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 14228816,
+      "outputSize": 73546,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (2)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 14228816,
+      "outputSize": 102545,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (2)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 14228816,
+      "outputSize": 133122,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (2)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 14228816,
+      "outputSize": 201159,
+      "compressionRatio": "98.6",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (2)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 5696676,
+      "outputSize": 6024,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (3)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 5696676,
+      "outputSize": 10017,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (3)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 5696676,
+      "outputSize": 23980,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (3)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 5696676,
+      "outputSize": 44628,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (3)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 5696676,
+      "outputSize": 42188,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (3)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 5696676,
+      "outputSize": 84122,
+      "compressionRatio": "98.5",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (3)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 1044825,
+      "outputSize": 9186,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (4)_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 1044825,
+      "outputSize": 13960,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (4)_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 1044825,
+      "outputSize": 41554,
+      "compressionRatio": "96.0",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (4)_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 1044825,
+      "outputSize": 71798,
+      "compressionRatio": "93.1",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (4)_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 1044825,
+      "outputSize": 71702,
+      "compressionRatio": "93.1",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty (4)_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 1044825,
+      "outputSize": 132955,
+      "compressionRatio": "87.3",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty (4)_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 4220663,
+      "outputSize": 5258,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty Launch and Marketing_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 4220663,
+      "outputSize": 8181,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty Launch and Marketing_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 4220663,
+      "outputSize": 30376,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty Launch and Marketing_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 4220663,
+      "outputSize": 46657,
+      "compressionRatio": "98.9",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty Launch and Marketing_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 4220663,
+      "outputSize": 55014,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\webp\\LV x Murakami Beauty Launch and Marketing_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 4220663,
+      "outputSize": 87128,
+      "compressionRatio": "97.9",
+      "path": "public\\optimized\\images\\jpg\\LV x Murakami Beauty Launch and Marketing_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 2614219,
+      "outputSize": 2448,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 1_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 2614219,
+      "outputSize": 4362,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 1_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 2614219,
+      "outputSize": 10702,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 1_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 2614219,
+      "outputSize": 23999,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 1_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 2614219,
+      "outputSize": 16888,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 1_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 2614219,
+      "outputSize": 42356,
+      "compressionRatio": "98.4",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 1_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 78404,
+      "outputSize": 1852,
+      "compressionRatio": "97.6",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 2_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 78404,
+      "outputSize": 3748,
+      "compressionRatio": "95.2",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 2_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 78404,
+      "outputSize": 8158,
+      "compressionRatio": "89.6",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 2_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 78404,
+      "outputSize": 20611,
+      "compressionRatio": "73.7",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 2_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 78404,
+      "outputSize": 12376,
+      "compressionRatio": "84.2",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 2_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 78404,
+      "outputSize": 33078,
+      "compressionRatio": "57.8",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 2_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 1705525,
+      "outputSize": 6840,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 3_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 1705525,
+      "outputSize": 11127,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 3_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 1705525,
+      "outputSize": 28370,
+      "compressionRatio": "98.3",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 3_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 1705525,
+      "outputSize": 55445,
+      "compressionRatio": "96.7",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 3_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 1705525,
+      "outputSize": 49626,
+      "compressionRatio": "97.1",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 3_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 1705525,
+      "outputSize": 108065,
+      "compressionRatio": "93.7",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 3_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 2733864,
+      "outputSize": 2470,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 4_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 2733864,
+      "outputSize": 4439,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 4_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 2733864,
+      "outputSize": 10874,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 4_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 2733864,
+      "outputSize": 24482,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 4_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 2733864,
+      "outputSize": 16486,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\webp\\portfolio img car 4_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 2733864,
+      "outputSize": 41975,
+      "compressionRatio": "98.5",
+      "path": "public\\optimized\\images\\jpg\\portfolio img car 4_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 27575091,
+      "outputSize": 9786,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\6U3A8159_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 27575091,
+      "outputSize": 14774,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\6U3A8159_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 27575091,
+      "outputSize": 33530,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\6U3A8159_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 27575091,
+      "outputSize": 61936,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\6U3A8159_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 27575091,
+      "outputSize": 58770,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\6U3A8159_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 27575091,
+      "outputSize": 118225,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\jpg\\6U3A8159_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 16821590,
+      "outputSize": 5244,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\webp\\6U3A8169_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 16821590,
+      "outputSize": 7971,
+      "compressionRatio": "100.0",
+      "path": "public\\optimized\\images\\jpg\\6U3A8169_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 16821590,
+      "outputSize": 22514,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\6U3A8169_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 16821590,
+      "outputSize": 42068,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\jpg\\6U3A8169_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 16821590,
+      "outputSize": 32312,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\6U3A8169_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 16821590,
+      "outputSize": 65570,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\jpg\\6U3A8169_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 23581002,
+      "outputSize": 13424,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\6U4A5901_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 23581002,
+      "outputSize": 18601,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\jpg\\6U4A5901_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 23581002,
+      "outputSize": 72836,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\webp\\6U4A5901_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 23581002,
+      "outputSize": 112757,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\jpg\\6U4A5901_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 23581002,
+      "outputSize": 112456,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\6U4A5901_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 23581002,
+      "outputSize": 181980,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\6U4A5901_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 725006,
+      "outputSize": 1972,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.16.46 PM_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 725006,
+      "outputSize": 5584,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.16.46 PM_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 725006,
+      "outputSize": 5704,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.16.46 PM_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 725006,
+      "outputSize": 17659,
+      "compressionRatio": "97.6",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.16.46 PM_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 725006,
+      "outputSize": 8458,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.16.46 PM_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 725006,
+      "outputSize": 28498,
+      "compressionRatio": "96.1",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.16.46 PM_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 1066592,
+      "outputSize": 2564,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.16 PM_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 1066592,
+      "outputSize": 4889,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.16 PM_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 1066592,
+      "outputSize": 9180,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.16 PM_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 1066592,
+      "outputSize": 21627,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.16 PM_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 1066592,
+      "outputSize": 13196,
+      "compressionRatio": "98.8",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.16 PM_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 1066592,
+      "outputSize": 33113,
+      "compressionRatio": "96.9",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.16 PM_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 6272488,
+      "outputSize": 5192,
+      "compressionRatio": "99.9",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.38 PM_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 6272488,
+      "outputSize": 9628,
+      "compressionRatio": "99.8",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.38 PM_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 6272488,
+      "outputSize": 18270,
+      "compressionRatio": "99.7",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.38 PM_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 6272488,
+      "outputSize": 40998,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.38 PM_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 6272488,
+      "outputSize": 31150,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.20.38 PM_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 6272488,
+      "outputSize": 82404,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.20.38 PM_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 995340,
+      "outputSize": 8736,
+      "compressionRatio": "99.1",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.21.58 PM_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 995340,
+      "outputSize": 12675,
+      "compressionRatio": "98.7",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.21.58 PM_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 995340,
+      "outputSize": 45352,
+      "compressionRatio": "95.4",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.21.58 PM_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 995340,
+      "outputSize": 74589,
+      "compressionRatio": "92.5",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.21.58 PM_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 995340,
+      "outputSize": 62696,
+      "compressionRatio": "93.7",
+      "path": "public\\optimized\\images\\webp\\Screenshot 2025-09-05 at 12.21.58 PM_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 995340,
+      "outputSize": 111402,
+      "compressionRatio": "88.8",
+      "path": "public\\optimized\\images\\jpg\\Screenshot 2025-09-05 at 12.21.58 PM_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 2359397,
+      "outputSize": 12888,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\313_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 2359397,
+      "outputSize": 18445,
+      "compressionRatio": "99.2",
+      "path": "public\\optimized\\images\\jpg\\313_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 2359397,
+      "outputSize": 57186,
+      "compressionRatio": "97.6",
+      "path": "public\\optimized\\images\\webp\\313_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 2359397,
+      "outputSize": 88052,
+      "compressionRatio": "96.3",
+      "path": "public\\optimized\\images\\jpg\\313_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 2359397,
+      "outputSize": 98308,
+      "compressionRatio": "95.8",
+      "path": "public\\optimized\\images\\webp\\313_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 2359397,
+      "outputSize": 159274,
+      "compressionRatio": "93.2",
+      "path": "public\\optimized\\images\\jpg\\313_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 1376522,
+      "outputSize": 6792,
+      "compressionRatio": "99.5",
+      "path": "public\\optimized\\images\\webp\\315_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 1376522,
+      "outputSize": 10299,
+      "compressionRatio": "99.3",
+      "path": "public\\optimized\\images\\jpg\\315_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 1376522,
+      "outputSize": 26984,
+      "compressionRatio": "98.0",
+      "path": "public\\optimized\\images\\webp\\315_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 1376522,
+      "outputSize": 49207,
+      "compressionRatio": "96.4",
+      "path": "public\\optimized\\images\\jpg\\315_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 1376522,
+      "outputSize": 45456,
+      "compressionRatio": "96.7",
+      "path": "public\\optimized\\images\\webp\\315_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 1376522,
+      "outputSize": 89050,
+      "compressionRatio": "93.5",
+      "path": "public\\optimized\\images\\jpg\\315_large.jpg"
+    },
+    {
+      "size": "thumbnail",
+      "format": "webp",
+      "originalSize": 2956656,
+      "outputSize": 12842,
+      "compressionRatio": "99.6",
+      "path": "public\\optimized\\images\\webp\\320_thumbnail.webp"
+    },
+    {
+      "size": "thumbnail",
+      "format": "jpg",
+      "originalSize": 2956656,
+      "outputSize": 17058,
+      "compressionRatio": "99.4",
+      "path": "public\\optimized\\images\\jpg\\320_thumbnail.jpg"
+    },
+    {
+      "size": "medium",
+      "format": "webp",
+      "originalSize": 2956656,
+      "outputSize": 61490,
+      "compressionRatio": "97.9",
+      "path": "public\\optimized\\images\\webp\\320_medium.webp"
+    },
+    {
+      "size": "medium",
+      "format": "jpg",
+      "originalSize": 2956656,
+      "outputSize": 91783,
+      "compressionRatio": "96.9",
+      "path": "public\\optimized\\images\\jpg\\320_medium.jpg"
+    },
+    {
+      "size": "large",
+      "format": "webp",
+      "originalSize": 2956656,
+      "outputSize": 101576,
+      "compressionRatio": "96.6",
+      "path": "public\\optimized\\images\\webp\\320_large.webp"
+    },
+    {
+      "size": "large",
+      "format": "jpg",
+      "originalSize": 2956656,
+      "outputSize": 168403,
+      "compressionRatio": "94.3",
+      "path": "public\\optimized\\images\\jpg\\320_large.jpg"
+    }
+  ]
+}
